@@ -1,147 +1,62 @@
-# Numerical Project: Mathematical Modeling of Fire Spatial Dynamics
+# Numerical Project: Fire Spatial Dynamics Modeling
 
-## Overview
+This repository contains a numerical project on the mathematical modeling of fire spread in spatial domains with obstacles.
 
-This repository contains a numerical project focused on the mathematical modeling and simulation of fire spatial dynamics.
+The project simulates fire-front propagation, airflow influence, aerosol particle transport, and secondary ignition sources. The main focus is on how wind and impermeable obstacles affect the shape, direction, and intensity of fire spread.
 
-The project investigates how fire spreads in different environments under the influence of wind, obstacles, aerosol transport, and secondary ignition sources. The main goal is to construct and analyze coupled numerical models that describe fire-front propagation, airflow behavior, and the transport of combustion particles.
+## Main Scenarios
 
-Two main scenarios are considered:
+The project considers two simulation scenarios:
 
-1. Fire spread in an open field with a lake as a natural impermeable obstacle.
-2. Fire and aerosol transport in an urbanized environment near a high-rise building.
+* fire spread in an open field with a lake as a natural impermeable obstacle;
+* aerosol and fire dynamics near a high-rise building in an urban environment.
 
-The project combines mathematical modeling, numerical algorithms, computational simulation, and visualization of results.
+## Numerical Models
 
-## Project Aim
+The project combines several mathematical models:
 
-The aim of this numerical project is to construct and investigate mathematical models of fire spread in realistic spatial conditions.
-
-The project studies how different factors affect fire dynamics, including:
-
-* wind speed and wind direction;
-* natural and artificial obstacles;
-* geometry of the computational domain;
-* transport of hot aerosol particles;
-* deposition of combustion products;
-* formation of secondary ignition sources.
-
-## Mathematical Models
-
-The project uses a system of interconnected mathematical models:
-
-* stationary airflow model;
-* non-stationary airflow model;
+* airflow model;
 * fire-front propagation model;
-* fire ignition and spread model;
-* aerosol transport model.
+* ignition and secondary fire source model;
+* aerosol transport model;
+* deposited particle concentration model.
 
-These models are combined into one coupled simulation framework in order to describe the interaction between airflow, fire propagation, obstacles, and combustion particles.
+## Numerical Method
 
-## Numerical Approach
+The simulation workflow includes:
 
-The numerical solution is based on the following main steps:
-
-1. Define the computational domain.
-2. Discretize the domain and obstacle boundaries.
-3. Construct the airflow field using the method of discrete singularities.
-4. Solve the resulting system of linear algebraic equations.
-5. Advance the model in time using the Euler method.
-6. Simulate fire-front propagation.
-7. Apply obstacle constraints.
-8. Generate secondary ignition sources.
-9. Visualize and analyze the simulation results.
-
-As an applied mathematics project, the work focuses on transforming a real physical process into a mathematical model, then into a numerical algorithm and computational simulation.
+* defining the computational domain;
+* discretizing obstacle boundaries;
+* constructing the airflow field using the method of discrete singularities;
+* solving the resulting linear algebraic system;
+* advancing the model in time using the Euler method;
+* simulating fire-front movement and aerosol transport;
+* visualizing numerical results.
 
 ## What Was Done
 
-In this project, the fire spread problem was formulated as a system of mathematical and numerical models.
+As a numerical applied mathematics project, this work includes:
 
-The main work included:
-
-* formulation of mathematical models for airflow, fire-front motion, aerosol transport, obstacles, and secondary ignition;
-* construction of coupled models for different types of environments;
-* implementation of numerical algorithms for fire-front movement and particle transport;
-* simulation of fire spread under different wind conditions;
-* modeling of impermeable obstacles such as a lake and a high-rise building;
-* analysis of how obstacles change the shape and direction of fire propagation;
-* visualization of fire dynamics and deposited particle concentration.
-
-## Simulation Scenarios
-
-### 1. Fire Spread in a Field with a Lake
-
-The first scenario considers fire spread in an open field with a lake acting as a natural impermeable obstacle.
-
-Without wind, the fire front spreads almost symmetrically from the initial ignition source. The lake blocks the propagation, so the fire front moves around it instead of passing through it.
-
-With wind, the fire front becomes elongated in the wind direction. The lake changes the geometry of the spread and creates regions where the fire propagation is slowed down or redirected.
-
-### 2. Aerosol Transport Around a High-Rise Building
-
-The second scenario considers the transport of combustion particles near a high-rise building.
-
-The building is modeled as an impermeable obstacle. As a result, the airflow and aerosol particles move around the building. This changes the spatial distribution of pollution and creates areas with higher concentration of deposited combustion products.
-
-### 3. General Fire Spread Model
-
-The general model combines wind influence, obstacles, aerosol transport, and secondary ignition sources.
-
-This makes the simulation closer to real fire-spread conditions, where hot particles or sparks can be transported by the wind and create new ignition zones.
+* formulation of the fire spread problem as a coupled mathematical model;
+* implementation of numerical algorithms for fire-front and particle movement;
+* modeling of impermeable obstacles such as a lake and a building;
+* simulation of different wind directions;
+* visualization and analysis of fire spread and particle deposition.
 
 ## Results
 
-The numerical experiments show that wind and obstacles have a significant influence on fire dynamics.
+The simulations show that:
 
-The main observations are:
+* wind strongly affects the speed and direction of fire spread;
+* obstacles change the geometry of the fire front;
+* aerosol particles form a plume in the wind direction;
+* deposited particles help identify zones with higher pollution concentration;
+* secondary ignition sources can significantly change the overall fire dynamics.
 
-* wind changes the shape and speed of the fire front;
-* fire spreads faster in the wind direction;
-* impermeable obstacles force the fire front and airflow to move around them;
-* obstacles such as lakes and buildings significantly affect the geometry of fire propagation;
-* aerosol particles form a plume in the direction of airflow;
-* deposited particle concentration helps identify potentially dangerous pollution zones;
-* secondary ignition sources can strongly change the overall fire-spread pattern.
+## Practical Value
 
-## Scientific and Practical Value
-
-The novelty of the project is the combination of several processes into one coupled numerical model:
-
-* airflow;
-* fire-front propagation;
-* aerosol transport;
-* obstacle influence;
-* secondary ignition sources.
-
-The practical value of the model is that it can be used for:
-
-* predicting dangerous fire-spread zones;
-* analyzing the influence of wind and obstacles;
-* estimating pollution distribution;
-* identifying areas with increased concentration of combustion products;
-* supporting risk assessment;
-* emergency planning;
-* environmental monitoring;
-* urban safety analysis.
-
-## Technologies and Methods
-
-The project is based on numerical modeling and computational simulation methods, including:
-
-* mathematical modeling of physical processes;
-* boundary discretization;
-* method of discrete singularities;
-* numerical solution of linear algebraic systems;
-* Euler time-stepping method;
-* fire-front propagation algorithms;
-* particle transport simulation;
-* visualization of numerical results.
+The project can be useful for studying fire behavior, identifying dangerous zones, estimating pollution spread, and supporting risk assessment or emergency planning.
 
 ## Conclusion
 
-This numerical project demonstrates how applied mathematics can be used to model complex fire-spread processes.
-
-The project transforms a real-world physical problem into a system of mathematical models, develops numerical algorithms for simulation, and analyzes the influence of wind, obstacles, aerosol transport, and secondary ignition sources on fire dynamics.
-
-The proposed modeling approach can be useful for further research in fire safety, environmental monitoring, risk assessment, and emergency response planning.
+This numerical project demonstrates how mathematical modeling and computational methods can be used to simulate complex fire-spread processes under the influence of wind, obstacles, and combustion particle transport.
